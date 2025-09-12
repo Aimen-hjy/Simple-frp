@@ -63,7 +63,7 @@ func (client *Client) Connect() error {
 }
 func main() {
 	client := Client{
-		serverAddr: "104.214.184.154",
+		serverAddr: "20.255.156.175",
 		serverPort: "7000",
 		localAddr:  "127.0.0.1",
 		localPort:  "8080",

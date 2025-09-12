@@ -16,7 +16,7 @@ func (server *Server) Start() {
 	server.StartUserListener()
 }
 func (server *Server) StartClientListener() {
-	listener, err := net.Listen("tcp", server.frpcPort)
+	listener, err := net.Listen("tcp", ":"+server.frpcPort)
 	if err != nil {
 		log.Fatal("Client listener start failed:", err)
 	}
@@ -32,7 +32,7 @@ func (server *Server) StartClientListener() {
 	}
 }
 func (server *Server) StartUserListener() {
-	listener, err := net.Listen("tcp", server.publicPort)
+	listener, err := net.Listen("tcp", ":"+server.publicPort)
 	if err != nil {
 		log.Fatal("User listener start failed:", err)
 	}
