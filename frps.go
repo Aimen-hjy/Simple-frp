@@ -1,4 +1,4 @@
-package frp
+package main
 
 import (
 	"io"
